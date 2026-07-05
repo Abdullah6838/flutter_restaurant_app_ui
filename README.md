@@ -10,12 +10,12 @@ A modern and clean **Food Delivery UI** built with **Flutter**. This project dem
 
 | Home Screen | Product Screen |
 |-------------|--------------|
-| ![Home Screen](screenshots/home.png) | ![Food Details](screenshots/details.png) |
+| ![Home Screen](assets/home.jpg) | ![Food Details](assets/Product.jpg) |
 
-> Place your screenshots inside the `screenshots/` folder and rename them as:
+> Screenshots inside the `assets/` folder as:
 >
-> - `home.png`
-> - `details.png`
+> - `home.jpg`
+> - `Product.jpg`
 
 ---
 
