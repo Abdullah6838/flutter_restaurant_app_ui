@@ -2,7 +2,7 @@
 
 A modern and clean **Food Delivery UI** built with **Flutter**. This project demonstrates a beautiful mobile application interface for food ordering with a responsive design and smooth user experience.
 
-> **Note:** This project contains only the UI design and does not include backend integration or payment functionality.
+> **Note:** This project contains only the UI design and does not include backend integration or payment functionality..
 
 ---
 
