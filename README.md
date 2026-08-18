@@ -206,7 +206,8 @@ This project is licensed under the MIT License.
 
 **Abdullah**
 
-- GitHub: https://github.com/abdullah6838
+- **<a href="https://github.com/abdullah6838" target="_blank">GitHub</a>**
+- **<a href="https://linkedin.com/in/abdullah6838" target="_blank">LinkedIn</a>**
 
 ---
 
